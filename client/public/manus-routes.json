@@ -1,0 +1,14 @@
+{
+  "routes": [
+    { "path": "/", "title": "Spartan Lands — Greek land for sale, direct from the family" },
+    { "path": "/land", "title": "The Land" },
+    { "path": "/land/:slug", "title": "Parcel" },
+    { "path": "/region", "title": "The Region" },
+    { "path": "/buying-direct", "title": "Buying Direct" },
+    { "path": "/family", "title": "The Family" },
+    { "path": "/guides", "title": "Guides" },
+    { "path": "/guides/:slug", "title": "Guide" },
+    { "path": "/referral", "title": "Referral Bonus" },
+    { "path": "/contact", "title": "Contact" }
+  ]
+}

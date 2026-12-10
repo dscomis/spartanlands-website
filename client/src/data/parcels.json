@@ -1,0 +1,1201 @@
+[
+ {
+  "slug": "likorema-main",
+  "name": "Likorema Main",
+  "alias": null,
+  "kaek": "301110505004",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 49799,
+  "surveySheetM2": null,
+  "measuredM2": 1200557,
+  "legacyM2": 50124,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.797989,
+   36.773227
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.773227&mlon=22.797989#map=17/36.773227/22.797989",
+  "waterfront": "beach frontage",
+  "coastM": 292,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/likorema-main/Likorema-Main.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 1,200,557 m², while the cadastre records 49,799 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "logaraki",
+  "name": "Logaraki",
+  "alias": null,
+  "kaek": "301111006040",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 37972,
+  "surveySheetM2": null,
+  "measuredM2": 37287,
+  "legacyM2": 37200,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.808051,
+   36.764182
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.764182&mlon=22.808051#map=17/36.764182/22.808051",
+  "waterfront": "seaview",
+  "coastM": 849,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/logaraki/301111006040-Logaraki.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/logaraki/Apospasma301111006040_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/logaraki/KD301111006040_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 37,287 m², within 2% of the cadastre's 37,972 m²."
+ },
+ {
+  "slug": "trizi-large",
+  "name": "Trizi Large",
+  "alias": null,
+  "kaek": "301111306028",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 31050,
+  "surveySheetM2": null,
+  "measuredM2": 23916,
+  "legacyM2": 23600,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.843398,
+   36.769776
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.769776&mlon=22.843398#map=17/36.769776/22.843398",
+  "waterfront": null,
+  "coastM": 3927,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/trizi-large/Trizi-Large.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/trizi-large/Apospasma301111306028_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/trizi-large/KD301111306028_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 23,916 m², while the cadastre records 31,050 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "hamoutsa",
+  "name": "Hamoutsa",
+  "alias": null,
+  "kaek": "301012301053",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 30712,
+  "surveySheetM2": 30552,
+  "measuredM2": 22421,
+  "legacyM2": 30552,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.862053,
+   36.78531
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.78531&mlon=22.862053#map=17/36.78531/22.862053",
+  "waterfront": null,
+  "coastM": 5949,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/hamoutsa/Hamoutsa.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/hamoutsa/301012301053.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 22,421 m², while the cadastre records 30,712 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "karuni-laka",
+  "name": "Karuni Laka",
+  "alias": null,
+  "kaek": "301110501022",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 22054,
+  "surveySheetM2": null,
+  "measuredM2": 25593,
+  "legacyM2": 25500,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.803766,
+   36.774571
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.774571&mlon=22.803766#map=17/36.774571/22.803766",
+  "waterfront": "seaview",
+  "coastM": 785,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/karuni-laka/K-Location.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/karuni-laka/Apospasma301110501022_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/karuni-laka/KD301110501022_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 25,593 m², while the cadastre records 22,054 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "pakia-parcel-03",
+  "name": "Pakia parcel 03",
+  "alias": null,
+  "kaek": "301110505032",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 10019,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.795259,
+   36.773723
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.773723&mlon=22.795259#map=17/36.773723/22.795259",
+  "waterfront": "beach frontage",
+  "coastM": 190,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [],
+  "note": null
+ },
+ {
+  "slug": "hamoutsa-aeli-grove",
+  "name": "Hamoutsa / Aeli grove",
+  "alias": "not previously listed",
+  "kaek": "301012301058",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Δενδρώδης - Ελαιώνας",
+  "useEn": "Tree crop — olive grove",
+  "sharePct": 100,
+  "officialM2": 9289,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.864941,
+   36.785195
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.785195&mlon=22.864941#map=17/36.785195/22.864941",
+  "waterfront": null,
+  "coastM": 6256,
+  "contextPhoto": null,
+  "downloads": [],
+  "note": "This parcel is not previously listed."
+ },
+ {
+  "slug": "high-school-main-2",
+  "name": "High School Main 2",
+  "alias": "listed as Koristra High School 02",
+  "kaek": "301010340001",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Αστικός αδόμητος χώρος",
+  "useEn": "Urban unbuilt land",
+  "sharePct": 100,
+  "officialM2": 9166,
+  "surveySheetM2": 9183,
+  "measuredM2": 9490,
+  "legacyM2": 9469,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.856943,
+   36.80223
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.80223&mlon=22.856943#map=17/36.80223/22.856943",
+  "waterfront": null,
+  "coastM": 6062,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/koristra-high-school-02/Kouristra-High-School-2.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 9,490 m², within 4% of the cadastre's 9,166 m². This parcel is listed as Koristra High School 02."
+ },
+ {
+  "slug": "zougri",
+  "name": "Zougri",
+  "alias": null,
+  "kaek": "301012118091",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 8338,
+  "surveySheetM2": 8828,
+  "measuredM2": 8848,
+  "legacyM2": 8828,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.876965,
+   36.798288
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.798288&mlon=22.876965#map=17/36.798288/22.876965",
+  "waterfront": null,
+  "coastM": 7598,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/zougri/Zougri_-Polygon-1.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/zougri/301012118091.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 8,848 m², within 6% of the cadastre's 8,338 m²."
+ },
+ {
+  "slug": "high-school-main-1",
+  "name": "High School Main 1",
+  "alias": "listed as Koristra High School 01",
+  "kaek": "301010322001",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Αστικός αδόμητος χώρος",
+  "useEn": "Urban unbuilt land",
+  "sharePct": 100,
+  "officialM2": 7826,
+  "surveySheetM2": 9803,
+  "measuredM2": 9825,
+  "legacyM2": 9803,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.857964,
+   36.802216
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.802216&mlon=22.857964#map=17/36.802216/22.857964",
+  "waterfront": null,
+  "coastM": 6098,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/koristra-high-school-01/Kouristra-High-01.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/koristra-high-school-01/301010322001.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 9,825 m², while the cadastre records 7,826 m². Both figures are shown; the difference should be settled with the notary before a transfer. The Klimatologio survey sheet records 9,803 m² against the cadastre's 7,826 m². This parcel is listed as Koristra High School 01."
+ },
+ {
+  "slug": "madra",
+  "name": "Madra",
+  "alias": null,
+  "kaek": "301111408009",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 6426,
+  "surveySheetM2": null,
+  "measuredM2": 7664,
+  "legacyM2": 6400,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.857101,
+   36.789463
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.789463&mlon=22.857101#map=17/36.789463/22.857101",
+  "waterfront": null,
+  "coastM": 5649,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/madra/301111408009-Madra.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/madra/Apospasma301111408009_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/madra/KD301111408009_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 7,664 m², while the cadastre records 6,426 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "pakia-parcel-15",
+  "name": "Pakia parcel 15",
+  "alias": null,
+  "kaek": "301111714015",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 6370,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.860702,
+   36.767483
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.767483&mlon=22.860702#map=17/36.767483/22.860702",
+  "waterfront": null,
+  "coastM": 5405,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [],
+  "note": null
+ },
+ {
+  "slug": "madra-kala",
+  "name": "Madra Kala",
+  "alias": null,
+  "kaek": "301111409011",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 5805,
+  "surveySheetM2": null,
+  "measuredM2": 5948,
+  "legacyM2": 5934,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.855126,
+   36.78885
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.78885&mlon=22.855126#map=17/36.78885/22.855126",
+  "waterfront": null,
+  "coastM": 5460,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/madra-kala/Madra-Kala_-Polygon.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/madra-kala/Apospasma301111409011_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/madra-kala/KD301111409011_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 5,948 m², within 2% of the cadastre's 5,805 m²."
+ },
+ {
+  "slug": "nikolakakou",
+  "name": "Nikolakakou",
+  "alias": null,
+  "kaek": "301111416006",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 5595,
+  "surveySheetM2": null,
+  "measuredM2": 5317,
+  "legacyM2": 4894,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.859679,
+   36.784403
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.784403&mlon=22.859679#map=17/36.784403/22.859679",
+  "waterfront": null,
+  "coastM": 5798,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/nikolakakou/301111416006-Nikolakakou.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/nikolakakou/Apospasma301111416006_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/nikolakakou/KD301111416006_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 5,317 m², within 5% of the cadastre's 5,595 m²."
+ },
+ {
+  "slug": "pakia-parcel-13",
+  "name": "Pakia parcel 13",
+  "alias": null,
+  "kaek": "301111504087",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 5131,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.841137,
+   36.751776
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.751776&mlon=22.841137#map=17/36.751776/22.841137",
+  "waterfront": null,
+  "coastM": 3026,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [],
+  "note": null
+ },
+ {
+  "slug": "kapelleri-2",
+  "name": "Kapelleri 2",
+  "alias": "not previously listed",
+  "kaek": "301012211055",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 4216,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.880559,
+   36.789992
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.789992&mlon=22.880559#map=17/36.789992/22.880559",
+  "waterfront": null,
+  "coastM": 7728,
+  "contextPhoto": null,
+  "downloads": [],
+  "note": "This parcel is not previously listed."
+ },
+ {
+  "slug": "trizi-large2",
+  "name": "Trizi Large 2",
+  "alias": null,
+  "kaek": "301111204041",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 3589,
+  "surveySheetM2": null,
+  "measuredM2": 3931,
+  "legacyM2": 3922,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.841265,
+   36.770038
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.770038&mlon=22.841265#map=17/36.770038/22.841265",
+  "waterfront": null,
+  "coastM": 3838,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/trizi-large2/301111204041-Trizi-Venu-1.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/trizi-large2/Apospasma301111204041_0_0.pdf",
+    "label": "Cadastral extract (PDF)",
+    "hint": "Official extract for this property ID"
+   },
+   {
+    "key": "file/trizi-large2/KD301111204041_0_0.pdf",
+    "label": "Cadastral diagram (PDF)",
+    "hint": "The surveyed plot drawing"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 3,931 m², within 10% of the cadastre's 3,589 m²."
+ },
+ {
+  "slug": "abeli-kala",
+  "name": "Abeli Kala",
+  "alias": null,
+  "kaek": "301012301059",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 2822,
+  "surveySheetM2": 2854,
+  "measuredM2": 2861,
+  "legacyM2": 2997,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.86097,
+   36.784796
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.784796&mlon=22.86097#map=17/36.784796/22.86097",
+  "waterfront": null,
+  "coastM": 5930,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/abeli-kala/Abeli-Kala.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/abeli-kala/301012301059.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 2,861 m², within 1% of the cadastre's 2,822 m²."
+ },
+ {
+  "slug": "trizi-venu",
+  "name": "Trizi Venu",
+  "alias": "called Mavroteico on the old site",
+  "kaek": "301012210032",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 2654,
+  "surveySheetM2": 3922,
+  "measuredM2": 23495,
+  "legacyM2": 22900,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.874275,
+   36.791885
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.791885&mlon=22.874275#map=17/36.791885/22.874275",
+  "waterfront": null,
+  "coastM": 7220,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/mavroteico/Mavroteico.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/mavroteico/301012210032.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 23,495 m², while the cadastre records 2,654 m². Both figures are shown; the difference should be settled with the notary before a transfer. The Klimatologio survey sheet records 3,922 m² against the cadastre's 2,654 m². This parcel is called Mavroteico on the old site."
+ },
+ {
+  "slug": "koliakos",
+  "name": "Koliakos",
+  "alias": null,
+  "kaek": "301012210076",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 2542,
+  "surveySheetM2": 2601,
+  "measuredM2": 2607,
+  "legacyM2": 2601,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.868595,
+   36.7923
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.7923&mlon=22.868595#map=17/36.7923/22.868595",
+  "waterfront": null,
+  "coastM": 6739,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/koliakos/Koliakos.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/koliakos/301012210076-1.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 2,607 m², within 3% of the cadastre's 2,542 m²."
+ },
+ {
+  "slug": "variko",
+  "name": "Variko",
+  "alias": null,
+  "kaek": "301012210065",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 2513,
+  "surveySheetM2": 2428,
+  "measuredM2": 2435,
+  "legacyM2": 2459,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.870811,
+   36.791464
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.791464&mlon=22.870811#map=17/36.791464/22.870811",
+  "waterfront": null,
+  "coastM": 6910,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/variko/Variko-1.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/variko/301012211046-1.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 2,435 m², within 3% of the cadastre's 2,513 m²."
+ },
+ {
+  "slug": "rema",
+  "name": "Rema",
+  "alias": null,
+  "kaek": "301111201035",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 1953,
+  "surveySheetM2": null,
+  "measuredM2": 2357,
+  "legacyM2": 2352,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.841827,
+   36.780216
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.780216&mlon=22.841827#map=17/36.780216/22.841827",
+  "waterfront": null,
+  "coastM": 4144,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/rema/Rema.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 2,357 m², while the cadastre records 1,953 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "high-school-main-3",
+  "name": "High School Main 3",
+  "alias": "listed as Koristra High School 04",
+  "kaek": "301010331003",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Αστικός αδόμητος χώρος",
+  "useEn": "Urban unbuilt land",
+  "sharePct": 100,
+  "officialM2": 1841,
+  "surveySheetM2": 1983,
+  "measuredM2": 1988,
+  "legacyM2": 1983,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.857962,
+   36.803773
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.803773&mlon=22.857962#map=17/36.803773/22.857962",
+  "waterfront": null,
+  "coastM": 6200,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/koristra-high-school-04/Kouristra-High-School-4.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/koristra-high-school-04/301010331003.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 1,988 m², within 8% of the cadastre's 1,841 m². This parcel is listed as Koristra High School 04."
+ },
+ {
+  "slug": "kapelleri",
+  "name": "Kapelleri",
+  "alias": null,
+  "kaek": "301012211046",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 1712,
+  "surveySheetM2": 1991,
+  "measuredM2": 1672,
+  "legacyM2": 1991,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.88113,
+   36.788429
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.788429&mlon=22.88113#map=17/36.788429/22.88113",
+  "waterfront": null,
+  "coastM": 7762,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/kapelleri/Kapelleri_Polygon.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/kapelleri/301012211046.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 1,672 m², within 2% of the cadastre's 1,712 m². The Klimatologio survey sheet records 1,991 m² against the cadastre's 1,712 m²."
+ },
+ {
+  "slug": "pakia-parcel-05",
+  "name": "Pakia parcel 05",
+  "alias": null,
+  "kaek": "301110904013",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Κατοικία >= 80%",
+  "useEn": "Residential (house)",
+  "sharePct": 100,
+  "officialM2": 1692,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.849908,
+   36.791946
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.791946&mlon=22.849908#map=17/36.791946/22.849908",
+  "waterfront": null,
+  "coastM": 5110,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [],
+  "note": null
+ },
+ {
+  "slug": "kaberi-upper",
+  "name": "Kaberi Upper",
+  "alias": null,
+  "kaek": "301010212005",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 1289,
+  "surveySheetM2": 1497,
+  "measuredM2": 1501,
+  "legacyM2": 1497,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.85216,
+   36.796053
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.796053&mlon=22.85216#map=17/36.796053/22.85216",
+  "waterfront": null,
+  "coastM": 5437,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/kaberi-upper/Kaberi-Upper.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/kaberi-upper/301010212005.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 1,501 m², while the cadastre records 1,289 m². Both figures are shown; the difference should be settled with the notary before a transfer. The Klimatologio survey sheet records 1,497 m² against the cadastre's 1,289 m²."
+ },
+ {
+  "slug": "kouristra-urban-plot",
+  "name": "Kouristra urban plot",
+  "alias": "listed as Koristra High School 05",
+  "kaek": "301010320022",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Αστικός αδόμητος χώρος",
+  "useEn": "Urban unbuilt land",
+  "sharePct": 100,
+  "officialM2": 1232,
+  "surveySheetM2": null,
+  "measuredM2": 1300,
+  "legacyM2": 1298,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.857295,
+   36.803079
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.803079&mlon=22.857295#map=17/36.803079/22.857295",
+  "waterfront": null,
+  "coastM": 6110,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/koristra-high-school-05/Kouristra-High-School-5.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 1,300 m², within 6% of the cadastre's 1,232 m². This parcel is listed as Koristra High School 05."
+ },
+ {
+  "slug": "kaberi-lower",
+  "name": "Kaberi Lower",
+  "alias": null,
+  "kaek": "301010213002",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 1100,
+  "surveySheetM2": 1138,
+  "measuredM2": 1141,
+  "legacyM2": 1138,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.852592,
+   36.795993
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.795993&mlon=22.852592#map=17/36.795993/22.852592",
+  "waterfront": null,
+  "coastM": 5464,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/kaberi-lower/Kaberi-Lower_Polygon.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/kaberi-lower/301010213002.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 1,141 m², within 4% of the cadastre's 1,100 m²."
+ },
+ {
+  "slug": "elea-beach-plot",
+  "name": "Elea beach plot",
+  "alias": "on the water",
+  "kaek": "300550118009",
+  "village": "Elea",
+  "areaGroup": "Elea",
+  "areaGroupTitle": "Elea Beach",
+  "areaGroupGreek": "Δ.Ε. Μονεμβασίας",
+  "useGreek": "Αστικός αδόμητος χώρος",
+  "useEn": "Urban unbuilt land",
+  "sharePct": 100,
+  "officialM2": 771,
+  "surveySheetM2": 912,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30055",
+  "centroid": [
+   22.801585,
+   36.755032
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.755032&mlon=22.801585#map=17/36.755032/22.801585",
+  "waterfront": "on the water",
+  "coastM": 24,
+  "contextPhoto": "2024_08_Elea-1",
+  "downloads": [],
+  "note": "The Klimatologio survey sheet records 912 m² against the cadastre's 771 m². This parcel is on the water."
+ },
+ {
+  "slug": "high-school-main-4",
+  "name": "High School Main 4",
+  "alias": "listed as Koristra High School 03",
+  "kaek": "301010301001",
+  "village": "Molaoi",
+  "areaGroup": "Molai",
+  "areaGroupTitle": "Molai",
+  "areaGroupGreek": "Δ.Ε. Μολάων",
+  "useGreek": "Αστικός αδόμητος χώρος",
+  "useEn": "Urban unbuilt land",
+  "sharePct": 100,
+  "officialM2": 682,
+  "surveySheetM2": 728,
+  "measuredM2": 729,
+  "legacyM2": 728,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30101",
+  "centroid": [
+   22.858696,
+   36.800938
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.800938&mlon=22.858696#map=17/36.800938/22.858696",
+  "waterfront": null,
+  "coastM": 6150,
+  "contextPhoto": "2024_08_Molaoi-Castle-mp4-image",
+  "downloads": [
+   {
+    "key": "file/koristra-high-school-03/Kouristra-High-School-03.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   },
+   {
+    "key": "file/koristra-high-school-03/301010301001.pdf",
+    "label": "Survey documents (PDF)",
+    "hint": "Scans held for this parcel"
+   }
+  ],
+  "note": "The family's KMZ boundary measures 729 m², within 7% of the cadastre's 682 m². This parcel is listed as Koristra High School 03."
+ },
+ {
+  "slug": "strip",
+  "name": "Strip",
+  "alias": null,
+  "kaek": "301110506015",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "Καλλιέργεια",
+  "useEn": "Cultivated farmland",
+  "sharePct": 100,
+  "officialM2": 102,
+  "surveySheetM2": null,
+  "measuredM2": 479,
+  "legacyM2": null,
+  "verified": true,
+  "cadastreLink": "https://www.ktimatologio.gr/ota/30111",
+  "centroid": [
+   22.798919,
+   36.781553
+  ],
+  "mapUrl": "https://www.openstreetmap.org/?mlat=36.781553&mlon=22.798919#map=17/36.781553/22.798919",
+  "waterfront": "seaview",
+  "coastM": 452,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [
+   {
+    "key": "file/strip/301110506015-Strip.kmz",
+    "label": "Boundary file (KMZ)",
+    "hint": "Open in Google Earth to walk the parcel"
+   }
+  ],
+  "note": "The family's own KMZ boundary file for this parcel measures 479 m², while the cadastre records 102 m². Both figures are shown; the difference should be settled with the notary before a transfer."
+ },
+ {
+  "slug": "pakia-parcel-14",
+  "name": "Pakia parcel 14",
+  "alias": null,
+  "kaek": "301111511013",
+  "village": "Pakia",
+  "areaGroup": "Pakia",
+  "areaGroupTitle": "Pakia",
+  "areaGroupGreek": "Δ.Ε. Μολάων, Δ. Μονεμβασίας",
+  "useGreek": "",
+  "useEn": "",
+  "sharePct": null,
+  "officialM2": null,
+  "surveySheetM2": null,
+  "measuredM2": null,
+  "legacyM2": null,
+  "verified": false,
+  "cadastreLink": "https://www.ktimatologio.gr/maps",
+  "centroid": null,
+  "mapUrl": null,
+  "waterfront": null,
+  "coastM": null,
+  "contextPhoto": "2024_08_pakia-villege",
+  "downloads": [],
+  "note": "This ΚΑΕΚ does not resolve in the cadastre's public dataset. The number comes from the family's paper survey sheet and is published here so it can be checked, not hidden."
+ }
+]
